@@ -1,0 +1,89 @@
+{
+  "evaluation": {
+    "fault_accuracy": 100.0,
+    "fault_metrics": {
+      "access_problem": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 96
+      },
+      "billing_dispute": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 145
+      },
+      "general_comment": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 44
+      },
+      "hardware_fault": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 199
+      },
+      "pre_sales_query": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 56
+      },
+      "shipment_issue": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 178
+      },
+      "software_error": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 162
+      },
+      "warranty_return": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 120
+      }
+    },
+    "sent_accuracy": 45.1,
+    "sent_metrics": {
+      "positive": {
+        "precision": 0.615,
+        "recall": 0.516,
+        "f1_score": 0.561
+      },
+      "negative": {
+        "precision": 1.0,
+        "recall": 0.344,
+        "f1_score": 0.512
+      },
+      "neutral": {
+        "precision": 0.229,
+        "recall": 0.941,
+        "f1_score": 0.368
+      }
+    },
+    "urg_accuracy": 18.1,
+    "avg_resolution": 35.1,
+    "resolution_rate": 84.8,
+    "avg_csat": 1.83
+  },
+  "roi": {
+    "monthly_volume": 83,
+    "manual_monthly": 350.0,
+    "auto_monthly": 15.56,
+    "saving_monthly": 334.44,
+    "saving_annual": 4013.33,
+    "time_saved_pct": 95.6,
+    "critical_tickets": 98,
+    "escalation_pct": 9.8,
+    "resolution_rate": 84.8,
+    "avg_csat": 1.83
+  }
+}
